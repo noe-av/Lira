@@ -11,6 +11,26 @@
   is as good to watch as it is to hear.
 </p>
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/home.webp" width="100%" alt="Home">
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/new-releases.webp" width="100%" alt="New releases">
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/player-lyrics.webp" width="100%" alt="The player with lyrics">
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/player-queue.webp" width="100%" alt="The player with the queue">
+</p>
+
+<p align="center"><sub>The artists, covers and lyrics shown are made up.</sub></p>
+
 ## Download
 
 | System | Download |
