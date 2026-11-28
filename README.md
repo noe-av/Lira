@@ -35,26 +35,57 @@
 
 | System | Download |
 | --- | --- |
-| **Linux** (any distribution) | [AppImage](https://github.com/noe-av/Lira/releases/latest/download/Lira-linux-x86_64.AppImage) · [Flatpak](https://github.com/noe-av/Lira/releases/latest/download/Lira-linux-x86_64.flatpak) |
-| **Arch Linux and CachyOS** | [With pacman](#arch-linux-and-cachyos) |
-| **Android** | Coming soon |
+| **Android** (8 or later) | [APK](https://github.com/noe-av/Lira/releases/latest/download/Lira-android.apk) |
 | **Windows** | [Intel and AMD](https://github.com/noe-av/Lira/releases/latest/download/Lira-windows-x86_64-setup.exe) · [ARM](https://github.com/noe-av/Lira/releases/latest/download/Lira-windows-arm64-setup.exe) |
+| **Debian, Ubuntu and relatives** | [.deb](https://github.com/noe-av/Lira/releases/latest/download/Lira-linux-amd64.deb) |
+| **Fedora and relatives** | [.rpm](https://github.com/noe-av/Lira/releases/latest/download/Lira-linux-x86_64.rpm) |
+| **Arch Linux and CachyOS** | [With pacman](#arch-linux-and-cachyos) |
+| **Any Linux** | [Flatpak](https://github.com/noe-av/Lira/releases/latest/download/Lira-linux-x86_64.flatpak) · [AppImage](https://github.com/noe-av/Lira/releases/latest/download/Lira-linux-x86_64.AppImage) |
 | **macOS** | Coming soon |
 | **iPhone** | Coming soon |
 
+### Debian, Ubuntu and relatives
+
+From the folder with the download (Debian 12, Ubuntu 22.04 or later):
+
+```bash
+sudo apt install ./Lira-linux-amd64.deb
+```
+
+### Fedora and relatives
+
+```bash
+sudo dnf install ./Lira-linux-x86_64.rpm
+```
+
 ### Arch Linux and CachyOS
 
-Add Lira's repository once:
+pacman only looks in the repositories it knows about, so add Lira's once:
 
 ```bash
 printf '\n[lira]\nSigLevel = Optional TrustAll\nServer = https://github.com/noe-av/Lira/releases/latest/download\n' | sudo tee -a /etc/pacman.conf
 ```
 
-Then install it. New versions arrive with your system updates.
+Then install it:
 
 ```bash
 sudo pacman -Syu lira
 ```
+
+## Updates
+
+Lira updates the way programs do on your system.
+
+| Installed with | New versions arrive |
+| --- | --- |
+| pacman | With `sudo pacman -Syu`, or your update tool such as `cachy-update` |
+| apt | With `sudo apt update` and `sudo apt upgrade`, or your software center |
+| dnf | With `sudo dnf upgrade`, or your software center |
+| Flatpak | With `flatpak update`, or your software center |
+| Windows | On their own |
+| Android and AppImage | When you press **Update**, at the top of Settings |
+
+Your data and downloads stay.
 
 ## Why Lira
 
