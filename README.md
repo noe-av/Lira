@@ -36,11 +36,25 @@
 | System | Download |
 | --- | --- |
 | **Linux** (any distribution) | [AppImage](https://github.com/noe-av/Lira/releases/latest/download/Lira-linux-x86_64.AppImage) · [Flatpak](https://github.com/noe-av/Lira/releases/latest/download/Lira-linux-x86_64.flatpak) |
-| **Arch Linux and CachyOS** | [AUR](https://aur.archlinux.org/packages/lira) |
-| **Android** | [APK](https://github.com/noe-av/Lira/releases/latest/download/Lira-android.apk) |
-| **Windows** | [Installer](https://github.com/noe-av/Lira/releases/latest/download/Lira-windows-x86_64-setup.exe) |
-| **macOS** | [DMG](https://github.com/noe-av/Lira/releases/latest/download/Lira-macos-universal.dmg) |
+| **Arch Linux and CachyOS** | [With pacman](#arch-linux-and-cachyos) |
+| **Android** | Coming soon |
+| **Windows** | [Intel and AMD](https://github.com/noe-av/Lira/releases/latest/download/Lira-windows-x86_64-setup.exe) · [ARM](https://github.com/noe-av/Lira/releases/latest/download/Lira-windows-arm64-setup.exe) |
+| **macOS** | Coming soon |
 | **iPhone** | Coming soon |
+
+### Arch Linux and CachyOS
+
+Add Lira's repository once:
+
+```bash
+printf '\n[lira]\nSigLevel = Optional TrustAll\nServer = https://github.com/noe-av/Lira/releases/latest/download\n' | sudo tee -a /etc/pacman.conf
+```
+
+Then install it. New versions arrive with your system updates.
+
+```bash
+sudo pacman -Syu lira
+```
 
 ## Why Lira
 
