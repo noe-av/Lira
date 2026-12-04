@@ -93,9 +93,10 @@ Your data and downloads stay.
 - **Lyrics that sing along.** They follow the song as it plays, word by word when the lyrics allow it.
 - **Offline, with nothing missing.** Download your music and take its lyrics, covers and visuals with you.
 - **Always something to play.** Stations that change every day and new releases picked from your taste.
-- **Move between your devices.** Send the music from one to another and control it from any of them, on your own network, no internet required.
+- **Move between your devices.** Send the music from one to another and control it from any of them, on your own network, no internet required. Songs only one of them has travel too.
+- **Open any song.** A download or a voice note plays in Lira straight away, without adding it to your library.
 - **Sound your way.** An equalizer and even volume from one song to the next.
-- **All your music together.** Your server's library and the folders on your computer.
+- **All your music together.** Your server's library and the folders on your computer, or just a folder with no server at all.
 
 No ads. No subscriptions. Available in English and Spanish.
 
