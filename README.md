@@ -46,7 +46,7 @@
 
 ### Debian, Ubuntu and relatives
 
-From the folder with the download (Debian 12, Ubuntu 22.04 or later):
+From the folder with the download (Debian 13, Ubuntu 24.04 or later):
 
 ```bash
 sudo apt install ./Lira-linux-amd64.deb
@@ -82,8 +82,9 @@ Lira updates the way programs do on your system.
 | apt | With `sudo apt update` and `sudo apt upgrade`, or your software center |
 | dnf | With `sudo dnf upgrade`, or your software center |
 | Flatpak | With `flatpak update`, or your software center |
+| AppImage | With AppImageUpdate, or download the new one |
 | Windows | On their own |
-| Android and AppImage | When you press **Update**, at the top of Settings |
+| Android | When you press **Update**, at the top of Settings |
 
 Your data and downloads stay.
 
